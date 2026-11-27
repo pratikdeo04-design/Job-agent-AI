@@ -1,0 +1,6 @@
+fastapi
+apscheduler
+playwright
+python-docx
+reportlab
+uvicorn
